@@ -1,0 +1,6 @@
+{
+  "name": "GreatWay Roofing",
+  "description": "A premium, high-converting redesign of Southern California's most trusted roofing website.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
